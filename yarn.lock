@@ -7067,15 +7067,15 @@ gatsby-react-router-scroll@^6.16.1:
     "@babel/runtime" "^7.20.13"
     prop-types "^15.8.1"
 
-gatsby-remark-images@^7.16.0:
-  version "7.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-remark-images/-/gatsby-remark-images-7.16.0.tgz#3f09375272e759b4f8c5cb126898e0f77d050f72"
-  integrity sha512-8BYxFLU4koQrA0SrGwOHpdrh19vsoRYHxDb7o9ISVQU8d+CIc+fatoKkImvrxeMzx22th+ubw0oXvUNZooUeaQ==
+gatsby-remark-images@^7.16.1:
+  version "7.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-remark-images/-/gatsby-remark-images-7.16.1.tgz#fb397fd83f4c507e9f84800372a330333dfb553e"
+  integrity sha512-WXJjZ0OG5gmZDWOvz/yQopEB6aSpkm8wCZZsNmOipuxAcdEWaW5CnTSBuWTAd7v9QxkqtPGGg4QBeSaRgaaMJQ==
   dependencies:
     "@babel/runtime" "^7.20.13"
     chalk "^4.1.2"
     cheerio "1.0.0-rc.12"
-    gatsby-core-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
     is-relative-url "^3.0.0"
     lodash "^4.17.21"
     mdast-util-definitions "^4.0.0"
