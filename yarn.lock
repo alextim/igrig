@@ -4382,11 +4382,6 @@ ci-info@^2.0.0:
   resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-2.0.0.tgz#67a9e964be31a51e15e5010d58e6f12834002f46"
   integrity sha512-5tK7EtrZ0N+OLFMthtqOj4fI2Jeb88C4CAZPu25LDVUgXJ0A3Js4PMGqrn0JU1W0Mh1/Z8wZzYPxqUrXeBboCQ==
 
-ci-info@4.4.0:
-  version "4.4.0"
-  resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.4.0.tgz#7d54eff9f54b45b62401c26032696eb59c8bd18c"
-  integrity sha512-77PSwercCZU2Fc4sX94eF8k8Pxte6JAwL4/ICZLFjJLqegs7kCuAsqqj/70NQF6TvDpgFjkubQB2FW2ZZddvQg==
-
 cli-boxes@^2.2.1:
   version "2.2.1"
   resolved "https://registry.yarnpkg.com/cli-boxes/-/cli-boxes-2.2.1.tgz#ddd5035d25094fce220e9cab40a45840a440318f"
@@ -6927,28 +6922,6 @@ gatsby-core-utils@^4.0.0, gatsby-core-utils@^4.16.0, gatsby-core-utils@^4.16.1:
     tmp "^0.2.1"
     xdg-basedir "^4.0.0"
 
-gatsby-core-utils@^4.16.1:
-  version "4.16.1"
-  resolved "https://registry.yarnpkg.com/gatsby-core-utils/-/gatsby-core-utils-4.16.1.tgz#93bdf1a45b2bbadfff3ac9cb95eb0f9510c479af"
-  integrity sha512-jUGT0x4T6Q05hBKsvfdGh/Oam9l1n3WWKfRIla3xXvMYe2ydQeAi7+aV9TZivzil/QHR/5fkoECG9wAW9Xo/fg==
-  dependencies:
-    "@babel/runtime" "^7.20.13"
-    ci-info "4.4.0"
-    configstore "^5.0.1"
-    fastq "^1.15.0"
-    file-type "^16.5.4"
-    fs-extra "^11.2.0"
-    got "^11.8.6"
-    hash-wasm "^4.11.0"
-    import-from "^4.0.0"
-    lmdb "2.5.3"
-    lock "^1.1.0"
-    node-object-hash "^2.3.10"
-    proper-lockfile "^4.1.2"
-    resolve-from "^5.0.0"
-    tmp "^0.2.1"
-    xdg-basedir "^4.0.0"
-
 gatsby-graphiql-explorer@^3.16.0:
   version "3.16.0"
   resolved "https://registry.yarnpkg.com/gatsby-graphiql-explorer/-/gatsby-graphiql-explorer-3.16.0.tgz#3d4b397438df3117bf8ddfc6bba57b5b1a8ca7b7"
@@ -7248,10 +7221,10 @@ gatsby-transformer-sharp@^5.16.1:
     semver "^7.5.3"
     sharp "^0.32.6"
 
-gatsby-transformer-yaml@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-transformer-yaml/-/gatsby-transformer-yaml-5.16.0.tgz#9c1f0ca3cea7955bb66afb767b5dc30207a0403d"
-  integrity sha512-KVjuY8qR9AaEjZ0cEGUUFdBqReCKm/h/mtSkl/FSVURZLxbtr48yGogunVXR4ruX/9L08Qhq8fuArie4yXYnoQ==
+gatsby-transformer-yaml@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-transformer-yaml/-/gatsby-transformer-yaml-5.16.1.tgz#8fb551c7fa968a1c462c94f5c2723fb739c05c80"
+  integrity sha512-FtH4K2KPmc5jK9vl8VvlioW+Hd7iF/I4Omp7OepY8UXgmq7ChDhactKPRQGuEtRL4QYQgeqaiGqXtrZGLfKJGw==
   dependencies:
     "@babel/runtime" "^7.20.13"
     js-yaml "^4.1.0"
