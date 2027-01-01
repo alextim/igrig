@@ -4372,6 +4372,11 @@ ci-info@2.0.0, ci-info@^2.0.0:
   resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-2.0.0.tgz#67a9e964be31a51e15e5010d58e6f12834002f46"
   integrity sha512-5tK7EtrZ0N+OLFMthtqOj4fI2Jeb88C4CAZPu25LDVUgXJ0A3Js4PMGqrn0JU1W0Mh1/Z8wZzYPxqUrXeBboCQ==
 
+ci-info@4.4.0:
+  version "4.4.0"
+  resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.4.0.tgz#7d54eff9f54b45b62401c26032696eb59c8bd18c"
+  integrity sha512-77PSwercCZU2Fc4sX94eF8k8Pxte6JAwL4/ICZLFjJLqegs7kCuAsqqj/70NQF6TvDpgFjkubQB2FW2ZZddvQg==
+
 cli-boxes@^2.2.1:
   version "2.2.1"
   resolved "https://registry.yarnpkg.com/cli-boxes/-/cli-boxes-2.2.1.tgz#ddd5035d25094fce220e9cab40a45840a440318f"
@@ -6912,6 +6917,28 @@ gatsby-core-utils@^4.0.0, gatsby-core-utils@^4.16.0:
     tmp "^0.2.1"
     xdg-basedir "^4.0.0"
 
+gatsby-core-utils@^4.16.1:
+  version "4.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-core-utils/-/gatsby-core-utils-4.16.1.tgz#93bdf1a45b2bbadfff3ac9cb95eb0f9510c479af"
+  integrity sha512-jUGT0x4T6Q05hBKsvfdGh/Oam9l1n3WWKfRIla3xXvMYe2ydQeAi7+aV9TZivzil/QHR/5fkoECG9wAW9Xo/fg==
+  dependencies:
+    "@babel/runtime" "^7.20.13"
+    ci-info "4.4.0"
+    configstore "^5.0.1"
+    fastq "^1.15.0"
+    file-type "^16.5.4"
+    fs-extra "^11.2.0"
+    got "^11.8.6"
+    hash-wasm "^4.11.0"
+    import-from "^4.0.0"
+    lmdb "2.5.3"
+    lock "^1.1.0"
+    node-object-hash "^2.3.10"
+    proper-lockfile "^4.1.2"
+    resolve-from "^5.0.0"
+    tmp "^0.2.1"
+    xdg-basedir "^4.0.0"
+
 gatsby-graphiql-explorer@^3.16.0:
   version "3.16.0"
   resolved "https://registry.yarnpkg.com/gatsby-graphiql-explorer/-/gatsby-graphiql-explorer-3.16.0.tgz#3d4b397438df3117bf8ddfc6bba57b5b1a8ca7b7"
@@ -7096,16 +7123,16 @@ gatsby-plugin-typescript@^5.16.0:
     "@babel/runtime" "^7.20.13"
     babel-plugin-remove-graphql-queries "^5.16.0"
 
-gatsby-plugin-utils@^4.16.0:
-  version "4.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-utils/-/gatsby-plugin-utils-4.16.0.tgz#5d2a89cf0dd6e15779a73fba8899255cee526b02"
-  integrity sha512-5a2ui0XQBNP8vln/UyfaGBYrVpZ0oeK3fY6LjL2zx9H6wVcO5HLdjmU9yDUwQJygi2GtYW7VGQVKHfBGXMHI6A==
+gatsby-plugin-utils@^4.16.0, gatsby-plugin-utils@^4.16.1:
+  version "4.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-utils/-/gatsby-plugin-utils-4.16.1.tgz#6704a4aa3a114700e2cdc0edcb7da65f3af0380a"
+  integrity sha512-hiX5AW8LJqsTr18Xi5EnArGhtQIxgy+zZ4EhcmMu/CHyCC3viHBcoIPHKMdWK1pCakxoORBSbDv6kQT6j0UWuw==
   dependencies:
     "@babel/runtime" "^7.20.13"
     fastq "^1.16.0"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-sharp "^1.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-sharp "^1.16.1"
     graphql-compose "^9.0.10"
     import-from "^4.0.0"
     joi "^17.11.0"
@@ -7144,6 +7171,13 @@ gatsby-sharp@^1.16.0:
   version "1.16.0"
   resolved "https://registry.yarnpkg.com/gatsby-sharp/-/gatsby-sharp-1.16.0.tgz#0ffbc935df3bff072b8b48cff2ac5240750de137"
   integrity sha512-Xh2MwKtr9UYQnhlv5xpLXADRG6j/9dPgTLf010jNKQmvPsETkwZ3TZwnOpIgbGYJjg50rYzSCQ9RAuYXlqLmMA==
+  dependencies:
+    sharp "^0.32.6"
+
+gatsby-sharp@^1.16.1:
+  version "1.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-sharp/-/gatsby-sharp-1.16.1.tgz#ecae0a5c20bba20bf3206e4a61cdd0e3caa6c01e"
+  integrity sha512-T3XoZQN3txYYzKVb/cHcyZtkSb4Rk1nzJ0yApAmDVlEeYhvTMJYIKEDMOhij4oQhMr/Ldx9uRUSHpB4KvAIGxw==
   dependencies:
     sharp "^0.32.6"
 
@@ -7190,16 +7224,16 @@ gatsby-transformer-remark@^6.16.0:
     unist-util-select "^3.0.4"
     unist-util-visit "^2.0.3"
 
-gatsby-transformer-sharp@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-transformer-sharp/-/gatsby-transformer-sharp-5.16.0.tgz#625c7f994f3ec7813d107b86023df3d2d5562086"
-  integrity sha512-nRmA4JYfMjMP44T76HU8P56g2LnmdnN5LCLW0uJQBsbDKMCMnzxGyvNu3UPEqpQ+kfW9P6MVmDR50JAJezH9og==
+gatsby-transformer-sharp@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-transformer-sharp/-/gatsby-transformer-sharp-5.16.1.tgz#299d90a0e7b266a76b25d9b0cd08f0cc1249a610"
+  integrity sha512-32JrikDoiW88bJ9hd5sWX7C3DauS3/uyvUPU+aiE1baSNFXV/Yo+psdIDpDX7XbWzIpcNnR7vSpnz2EfNqKlyg==
   dependencies:
     "@babel/runtime" "^7.20.13"
     bluebird "^3.7.2"
     common-tags "^1.8.2"
     fs-extra "^11.2.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-plugin-utils "^4.16.1"
     probe-image-size "^7.2.3"
     semver "^7.5.3"
     sharp "^0.32.6"
