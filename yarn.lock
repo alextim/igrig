@@ -6984,15 +6984,15 @@ gatsby-plugin-emotion@^8.16.1:
     "@babel/runtime" "^7.20.13"
     "@emotion/babel-preset-css-prop" "^11.11.0"
 
-gatsby-plugin-feed@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-feed/-/gatsby-plugin-feed-5.16.0.tgz#3b87c04a30c452783e263aab205710ec176d147d"
-  integrity sha512-oKRmIbZjUS6TRRZJVP3n79jlqY5B99n4ovLxOrdrkWobmyGpIxUBRwUcIx8mrKz/7k9wxci3cdbn7pY9K18p9A==
+gatsby-plugin-feed@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-feed/-/gatsby-plugin-feed-5.16.1.tgz#e63385118e1f6c117c8ce87a1d96a35870f59a49"
+  integrity sha512-1SMvXQAppRrIqHuQGkIHGkvO4NgaGRV3Xx9HpeFcoiKvPae50Tx+mNvtPbXk8yuuhGGEt1jgedThdI07Vusvqg==
   dependencies:
     "@babel/runtime" "^7.20.13"
     common-tags "^1.8.2"
     fs-extra "^11.2.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-plugin-utils "^4.16.1"
     lodash.merge "^4.6.2"
     rss "^1.2.2"
 
